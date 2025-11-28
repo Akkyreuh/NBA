@@ -1,0 +1,3 @@
+@echo off
+echo Starting NBA Dashboard...
+streamlit run src/dashboard/app.py
